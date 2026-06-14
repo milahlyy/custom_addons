@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_svlk" model="ir.ui.view">
+        <field name="name">res.partner.form.cms.svlk</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Timber Legality" name="cms_timber_legality">
+                    <group>
+                        <group>
+                            <field name="cms_svlk_number"/>
+                            <field name="cms_svlk_valid_until"/>
+                            <field name="cms_svlk_status" widget="badge"/>
+                        </group>
+                        <group>
+                            <field name="cms_wood_types"/>
+                            <field name="cms_wood_origin"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

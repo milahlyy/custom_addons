@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mrp_production_form_pallet_specs" model="ir.ui.view">
+        <field name="name">mrp.production.form.cms.pallet.specs</field>
+        <field name="model">mrp.production</field>
+        <field name="inherit_id" ref="mrp.mrp_production_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='miscellaneous']" position="before">
+                <page string="Pallet Specification" name="cms_pallet_specification">
+                    <group>
+                        <group>
+                            <field name="cms_sale_line_id" readonly="1"/>
+                            <field name="cms_pallet_length"/>
+                            <field name="cms_pallet_width"/>
+                            <field name="cms_pallet_height"/>
+                            <field name="cms_wood_type"/>
+                        </group>
+                        <group>
+                            <field name="cms_strength_standard"/>
+                            <field name="cms_requires_fumigation"/>
+                            <field name="cms_customer_specification"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mrp_production_form_quality" model="ir.ui.view">
+        <field name="name">mrp.production.form.cms.quality</field>
+        <field name="model">mrp.production</field>
+        <field name="inherit_id" ref="mrp.mrp_production_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_open_cms_quality_checks" type="object" class="oe_stat_button" icon="fa-check-square-o">
+                    <field name="cms_quality_check_count" widget="statinfo" string="CMS Quality"/>
+                </button>
+            </xpath>
+            <xpath expr="//field[@name='state']" position="after">
+                <field name="cms_quality_state" widget="badge"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

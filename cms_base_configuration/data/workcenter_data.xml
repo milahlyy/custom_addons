@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="workcenter_cutting" model="mrp.workcenter">
+        <field name="name">CMS Cutting</field>
+        <field name="resource_calendar_id" ref="resource.resource_calendar_std"/>
+    </record>
+    <record id="workcenter_assembly" model="mrp.workcenter">
+        <field name="name">CMS Assembly</field>
+        <field name="resource_calendar_id" ref="resource.resource_calendar_std"/>
+    </record>
+    <record id="workcenter_nailing" model="mrp.workcenter">
+        <field name="name">CMS Nailing</field>
+        <field name="resource_calendar_id" ref="resource.resource_calendar_std"/>
+    </record>
+    <record id="workcenter_quality" model="mrp.workcenter">
+        <field name="name">CMS Quality Control</field>
+        <field name="resource_calendar_id" ref="resource.resource_calendar_std"/>
+    </record>
+    <record id="workcenter_fumigation" model="mrp.workcenter">
+        <field name="name">CMS Fumigation &amp; Packaging</field>
+        <field name="resource_calendar_id" ref="resource.resource_calendar_std"/>
+    </record>
+</odoo>

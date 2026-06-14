@@ -1,0 +1,3 @@
+External ID,Name,Internal Reference,Product Type,Unit of Measure,Purchase UoM,Sales Price,Cost,Can be Sold,Can be Purchased,Tracking
+cms_import.product_pallet,Pallet Kayu Custom,FG-PALLET-001,Storable Product,Units,Units,150000,110000,TRUE,FALSE,No Tracking
+cms_import.product_wood,Kayu Albasia,RM-WOOD-001,Storable Product,m³,m³,0,2500000,FALSE,TRUE,By Lots

@@ -1,0 +1,2 @@
+External ID,Customer/External ID,Customer Reference,Order Lines/Product/External ID,Order Lines/Quantity,Order Lines/Unit Price,Order Lines/Length (cm),Order Lines/Width (cm),Order Lines/Height (cm),Order Lines/Wood Type,Order Lines/Requires Fumigation
+cms_import.so_001,cms_import.customer_001,PO-CUSTOMER-001,cms_import.product_pallet,100,150000,120,100,15,Albasia,TRUE

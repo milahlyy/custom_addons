@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="dashboard_main" model="cms.kpi.dashboard">
+        <field name="name">PT CMS Operational Dashboard</field>
+        <field name="warehouse_capacity">5000</field>
+    </record>
+</odoo>

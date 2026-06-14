@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_stock_lot_form_svlk" model="ir.ui.view">
+        <field name="name">stock.lot.form.cms.svlk</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="SVLK Traceability" name="cms_svlk_traceability">
+                    <group>
+                        <group>
+                            <field name="cms_supplier_id"/>
+                            <field name="cms_svlk_number"/>
+                            <field name="cms_svlk_valid_until"/>
+                        </group>
+                        <group>
+                            <field name="cms_wood_type"/>
+                            <field name="cms_wood_origin"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

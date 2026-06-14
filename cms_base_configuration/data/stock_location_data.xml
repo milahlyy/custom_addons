@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="location_raw_material" model="stock.location">
+        <field name="name">Raw Materials</field>
+        <field name="location_id" ref="stock.stock_location_stock"/>
+        <field name="usage">internal</field>
+    </record>
+    <record id="location_wip" model="stock.location">
+        <field name="name">Work In Progress</field>
+        <field name="location_id" ref="stock.stock_location_stock"/>
+        <field name="usage">internal</field>
+    </record>
+    <record id="location_finished_goods" model="stock.location">
+        <field name="name">Finished Goods</field>
+        <field name="location_id" ref="stock.stock_location_stock"/>
+        <field name="usage">internal</field>
+    </record>
+    <record id="location_reject" model="stock.location">
+        <field name="name">Rejected Products</field>
+        <field name="location_id" ref="stock.stock_location_stock"/>
+        <field name="usage">internal</field>
+        <field name="scrap_location">True</field>
+    </record>
+    <record id="location_byproduct" model="stock.location">
+        <field name="name">By-products</field>
+        <field name="location_id" ref="stock.stock_location_stock"/>
+        <field name="usage">internal</field>
+    </record>
+</odoo>
